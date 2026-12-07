@@ -55,11 +55,11 @@ draft: false
 | 조토 패스 | 쿠폴라를 뺀 전부(종탑 포함) | 20유로 / 7유로 |
 | 기베르티 패스 | 세례당 + 박물관 + 산타 레파라타 | 15유로 / 5유로 |
 
-- 패스 구성은 [두오모 공식 브루넬레스키 패스 안내](https://duomo.firenze.it/en/720/brune), 요금은 [토스카나 관광청 안내](https://www.visittuscany.com/it/idee/complesso-di-santa-maria-del-fiore-pass/) 기준입니다. 공식 요금표 페이지([두오모 공식 요금](https://tickets.duomo.firenze.it/en/support/prices))는 이번에 내용을 불러오지 못해, **할인 요금이 몇 살부터 적용되는지와 아이 무료 나이**를 확인하지 못했습니다. **[확인 필요]**
+- 패스 구성은 [두오모 공식 브루넬레스키 패스 안내](https://duomo.firenze.it/en/720/brunelleschi-pass), 요금은 [토스카나 관광청 안내](https://www.visittuscany.com/it/idee/complesso-di-santa-maria-del-fiore-pass/) 기준입니다. 공식 요금표 페이지([두오모 공식 요금](https://tickets.duomo.firenze.it/en/support/prices))는 이번에 내용을 불러오지 못해, **할인 요금이 몇 살부터 적용되는지와 아이 무료 나이**를 확인하지 못했습니다. **[확인 필요]**
 
 | 항목 | 확인된 내용 | 출처 |
 |---|---|---|
-| 시간 예약 | **쿠폴라만** 날짜·시간을 골라야 하고, 발권 뒤에는 바꿀 수 없음. 종탑은 예약 없음 | [브루넬레스키 패스 안내](https://duomo.firenze.it/en/720/brune) |
+| 시간 예약 | **쿠폴라만** 날짜·시간을 골라야 하고, 발권 뒤에는 바꿀 수 없음. 종탑은 예약 없음 | [브루넬레스키 패스 안내](https://duomo.firenze.it/en/720/brunelleschi-pass) |
 | 사용 기간 | 고른 날짜부터 **3일** 안에 각 장소 1회씩 | 같은 페이지 |
 | 계단 | 쿠폴라 **463개**, 종탑 **414개**, 둘 다 엘리베이터 없음 | 같은 페이지 |
 | 아이 | 18세 미만은 어른 없이 쿠폴라·종탑에 들어갈 수 없음 | 같은 페이지 |
@@ -78,21 +78,22 @@ draft: false
 | 18세 미만 | **국적 상관없이 무료**, 여권이나 신분증 필요. 12세 미만은 어른과 함께 | [우피치 무료·할인 안내](https://www.uffizi.it/en/pages/free-and-reduced-tickets) |
 | 어른 요금 | 입장 당일 사면 **25유로**, 미리 사면 **29유로** | [우피치 공식 요금표](https://uffizi.it/en/pages/tickets-fares) |
 | 예약 | 문화부 안내에는 예약이 "필수"라고 적혀 있음 | [문화부 우피치 안내](https://cultura.gov.it/luogo/gallerie-degli-uffizi-gli-uffizi) |
-| 아침 일찍 할인 | 08:15\~08:55 입장하면 19유로. 단 안내된 기간은 1월 1\~9일, 2월 21일\~11월 9일, 12월 21\~31일 | [우피치 얼리버드 안내](https://www.uffizi.it/en/notices/early-bird-ticket-uffizi) |
+| 아침 일찍 할인 | 08:15\~08:55 입장하면 19유로라는 안내가 있지만, 2025년 요금 기준 공지라 2026-2027년에도 하는지는 **[확인 필요]** | [우피치 얼리버드 안내](https://www.uffizi.it/en/notices/early-bird-ticket-uffizi) |
+| 오후 할인 | 16:00 이후 입장하면 16유로 (2026년 1월 1일부터) | [우피치 오후 할인 안내](https://www.uffizi.it/en/notices/afternoon-discount-at-the-uffizi-gallery) |
 | 매달 첫째 일요일 | 누구나 무료, 이날은 예약 불가 | [문화부 우피치 안내](https://cultura.gov.it/luogo/gallerie-degli-uffizi-gli-uffizi) |
 | 사는 곳 | 공식 예매 사이트(tickets.uffizi.it), 콜센터, 우피치 로자 아래 매표소 | [우피치 공식 티켓 안내](https://uffizi.it/en/tickets) |
 
 알아둘 점:
-- 우피치 요금표는 "계절별 요금"이라고 소개되어 있는데, 표에는 한 가지 요금만 나옵니다. 얼리버드 안내에 적힌 기간을 보면 **12월 초·중순은 다른 계절 요금일 가능성**이 있습니다. 예매 화면의 실제 금액을 확인하세요. **[확인 필요]**
+- 우피치 요금표는 "계절별 요금"이라고 소개되어 있는데, 표에는 한 가지 요금만 나옵니다. 2025년 얼리버드 안내에 적힌 성수기 기간을 보면 **12월 초·중순은 다른 계절 요금일 가능성**이 있습니다. 예매 화면의 실제 금액을 확인하세요. **[확인 필요]**
 - 아이 무료표도 예약 시간대를 함께 잡아야 하는지는 확인하지 못했습니다. 우리는 어른 표를 살 때 아이 무료표를 같은 예약에 넣을 수 있는지 예매 화면에서 볼 계획입니다. **[확인 필요]**
 
-**우리 가족 계산 (미리 사는 경우):** 어른 2명 × 29유로 = **58유로**, 아이 2명 무료.
+**우리 가족 계산 (미리 사는 경우):** 어른 2명 × 29유로 = **58유로**, 아이 2명 무료. 오후 16시 이후에 들어가면 어른 2명 × 16유로 = **32유로**입니다.
 
 ## 4. 아카데미아 미술관(다비드상)
 
 | 항목 | 확인된 내용 | 출처 |
 |---|---|---|
-| 어른 요금 | **16유로**, 할인 2유로(EU 18\~25세) | [문화부 아카데미아 안내](https://cultura.gov.it/luogo/galleria-dell-accademia-di-firenze-1) |
+| 어른 요금 | **16유로**, 할인 2유로(할인 대상은 이 페이지에 없음 **[확인 필요]**) | [문화부 아카데미아 안내](https://cultura.gov.it/luogo/galleria-dell-accademia-di-firenze-1) |
 | 예약 | **선택**, 예약비 **4유로** | 같은 페이지 |
 | 휴관 | 월요일 | 같은 페이지 |
 | 18세 미만 | 이 페이지에는 나와 있지 않음 **[확인 필요]** | |
@@ -128,6 +129,7 @@ draft: false
 | [이탈리아 교통부(MIT) 파업 달력](https://mit.gov.it/node/124) | 철도·대중교통 파업 날짜 (공식 파업 달력으로 연결) |
 | [at 공식 사이트](https://www.at-bus.it/en/ticket) 공지 | 피렌체 버스·트램 파업과 운행 보장 시간 **[확인 필요]** |
 | [트렌이탈리아 파업 시 보장 열차](https://www.trenitalia.com/content/trenitalia/it/informazioni/treni-garantiti-incasodisciopero.app.html) | 다음 도시로 가는 기차가 파업과 겹칠 때 |
+
 ## 우리 가족 예상 입장료 (어른 2 + 아이 2)
 
 | 장소 | 예상 금액 | 비고 |
