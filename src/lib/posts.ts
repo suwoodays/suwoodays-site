@@ -49,6 +49,7 @@ export const CATEGORIES: Category[] = [
   { key: 'prep', name: '출발 전 준비', icon: '🧳', desc: '보험, 학교, 입국 서류, 통신처럼 떠나기 전에 정리한 것들' },
   { key: 'stay', name: '숙소·생활', icon: '🏠', desc: '숙소 고르기와 한 달 살아본 기록, 실제 비용' },
   { key: 'tour', name: '체험·투어', icon: '🗺️', desc: '아이와 다녀온 투어와 하루 코스, 실제 비용과 팁' },
+  { key: 'ai', name: 'AI회사 일지', icon: '🤖', desc: '코딩 모르는 아빠가 여행 중에 AI 직원으로 회사를 만드는 기록' },
 ];
 
 export function getCategory(key?: string): Category | undefined {
