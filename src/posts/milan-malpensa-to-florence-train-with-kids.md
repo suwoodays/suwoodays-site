@@ -119,10 +119,11 @@ draft: false
 | [트렌이탈리아 파업 시 보장 열차](https://www.trenitalia.com/content/trenitalia/it/informazioni/treni-garantiti-incasodisciopero.app.html) | 평일 지역열차 보장 시간대 **06:00\~09:00, 18:00\~21:00**. 고속·장거리 보장 열차는 별도 표(Tabella A)와 열차 검색 화면에 표시 |
 | 이미 달리고 있는 열차 | 파업 시작 후 1시간 안에 종점에 닿으면 끝까지 운행, 그보다 길면 중간역에서 멈출 수 있음 (같은 페이지) |
 
-**2026년 12월 중순 파업 예고 (2026년 11월 30일 기사 기준, 바뀔 수 있음)**
-- 12월 15일: 전국 택시 파업 08:00\~22:00 예고 (도시 간 이동일과 겹치면 역까지 택시 대신 버스·도보도 생각해 두기)
+**2026년 12월 중순 파업 정보 (2026년 12월 19일 다시 확인)**
+- 12월 15일 전국 택시 파업: 예고됐지만 12월 4일 노조가 **철회**했습니다. ([Sud e Futuri, 2026.12.4](https://www.sudefuturi.it/2026/12/04/taxi-revocato-lo-sciopero-del-15-dicembre-mobilitazione-ha-portato-due-importanti-e-concreti-risultati/))
 - 12월 16일: 이탈로 직원 파업 예고 (03:00\~다음 날 02:00, 09:01\~16:59 두 건)
-- 출처: [QualityTravel 12월 파업 달력](https://www.qualitytravel.it/scioperi-dicembre-2026-calendario-completo-tutte-le-date-di-treni-aerei-autostrade-e-mezzi-pubblici/194572) (언론 자료라 공식 달력에서 다시 확인 **[확인 필요]**)
+- 이탈로 파업 출처: [이탈리아 철도망 운영사(RFI) 안내](https://www.rfi.it/it/news-e-media/infomobilita/avvisi/2026/12/16/sciopero-del-personale-di-italo.html), [QuiFinanza, 2026.12.8](https://quifinanza.it/info-utili/scioperi/sciopero-italo-16-dicembre-2026/1027203/)
+- 12월 전체 일정: [QualityTravel 12월 파업 달력](https://www.qualitytravel.it/scioperi-dicembre-2026-calendario-completo-tutte-le-date-di-treni-aerei-autostrade-e-mezzi-pubblici/194572) (언론 자료라 공식 달력에서 다시 확인 **[확인 필요]**)
 
 ## 출발 전 점검표
 
