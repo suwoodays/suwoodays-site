@@ -1,6 +1,6 @@
 ---
-title: "로마 진실의 입 아이와 다녀온 후기: 운영 시간·입장료와 전설, 사진 찍어 주는 분 덕분에 웃은 날"
-description: "로마 진실의 입(Bocca della Verità)에 초등학생 두 아이와 다녀왔습니다. 위치(산타 마리아 인 코스메딘 성당 현관), 로마시 관광 사이트에 적힌 운영 시간, 입장권과 기부, 아이에게 들려주기 좋은 전설, 현장에서 사진 찍어 주는 분 이야기까지 정리했습니다."
+title: "로마 진실의 입 아이와 가볼만한곳 후기: 운영 시간·입장료·전설, 사진 찍어 주는 분 덕분에 웃은 날"
+description: "로마 진실의 입(Bocca della Verità)에 아이 둘과 다녀왔습니다. 위치(산타 마리아 인 코스메딘 성당 현관), 로마시 관광 사이트에 적힌 운영 시간, 입장권과 기부, 아이에게 들려주기 좋은 전설, 현장에서 사진 찍어 주는 분 이야기까지 정리했습니다."
 date: 2026-12-21
 tags: ["이탈리아", "로마", "진실의 입", "아이와 여행", "로마 아이와 가볼만한곳"]
 category: "tour"
@@ -32,10 +32,10 @@ draft: false
 | 생김새 | 지름 약 1.8m의 둥근 대리석 원판. 수염 난 남자 얼굴이 새겨져 있고 눈·코·입에 구멍이 뚫려 있습니다. 주피터, 숲의 신(파우누스), 강의 신이라는 설이 있습니다 | [Turismo Roma](https://turismoroma.it/en/places/mouth-truth) |
 | 원래 용도 | 고대 로마의 **하수구 덮개**였을 것으로 봅니다. 로마의 큰 하수도(클로아카 막시마)와 연결해 설명합니다 | [Turismo Roma](https://turismoroma.it/en/places/mouth-truth) |
 | 무게 | 1,300kg이 넘는다고 합니다 | [italia.it](https://www.italia.it/en/lazio/rome/bocca-della-verita) |
-| 지금 자리 | **1632년** 산타 마리아 인 코스메딘 성당 현관에 놓였습니다 | [Turismo Roma](https://www.turismoroma.it/it/luoghi/bocca-della-verita) |
+| 지금 자리 | **1632년** 산타 마리아 인 코스메딘 성당 현관에 놓였습니다 | [Turismo Roma](https://www.turismoroma.it/it/luoghi/bocca-della-verit%C3%A0) |
 | 이름 | '진실의 입'이라는 이름은 1485년 기록부터 보인다고 합니다 | [Turismo Roma](https://turismoroma.it/en/places/mouth-truth) |
 | 전설 | 거짓말한 사람이 손을 넣으면 입이 손을 문다는 중세 전설 | [Turismo Roma](https://turismoroma.it/en/places/mouth-truth), [italia.it](https://www.italia.it/en/lazio/rome/bocca-della-verita) |
-| 유명해진 계기 | 1953년 영화 「로마의 휴일」(오드리 헵번, 그레고리 펙) | [Turismo Roma](https://www.turismoroma.it/it/luoghi/bocca-della-verita) |
+| 유명해진 계기 | 1953년 영화 「로마의 휴일」(오드리 헵번, 그레고리 펙) | [Turismo Roma](https://www.turismoroma.it/it/luoghi/bocca-della-verit%C3%A0) |
 
 아이에게는 "옛날 로마 사람들의 하수구 뚜껑이었는데, 거짓말한 사람이 손을 넣으면 꽉 문대"라고 한 줄로 들려주면 충분합니다. 전설을 알고 가면 손을 넣는 순간이 더 재미있어집니다.
 
@@ -46,7 +46,7 @@ draft: false
 | 출처 | 적힌 시간 |
 |---|---|
 | [Turismo Roma 영어판](https://turismoroma.it/en/places/mouth-truth) | 매일 9:30-17:50 |
-| [Turismo Roma 이탈리아어판](https://www.turismoroma.it/it/luoghi/bocca-della-verita) | 매일 9:30-13:00, 14:00-17:50 (점심시간에 닫음) |
+| [Turismo Roma 이탈리아어판](https://www.turismoroma.it/it/luoghi/bocca-della-verit%C3%A0) | 매일 9:30-13:00, 14:00-17:50 (점심시간에 닫음) |
 | [italia.it (이탈리아 관광청)](https://www.italia.it/en/lazio/rome/bocca-della-verita) | 일-토 9:30-17:50 |
 
 - 같은 로마시 사이트인데 언어판마다 점심시간 휴식 여부가 다릅니다. 두 페이지 모두 "시간은 바뀔 수 있으니 성당에 전화(06 6787759)하거나 성당 사이트에서 확인하라"고 적고 있습니다. **13시-14시 사이는 피해서 가는 편이 안전합니다** **[확인 필요]**
@@ -96,7 +96,7 @@ A. 진실의 입은 성당 현관에 있고, 성당은 12세기에 세운 34m �
 
 | 항목 | 상태 | 출처 |
 |---|---|---|
-| 위치, 1632년부터 성당 현관, 지름 1.8m, 하수구 덮개설, 1485년 이름, 전설, 「로마의 휴일」 | 공식 관광 사이트 확인 (2026-12-21) | [Turismo Roma EN](https://turismoroma.it/en/places/mouth-truth), [Turismo Roma IT](https://www.turismoroma.it/it/luoghi/bocca-della-verita) |
+| 위치, 1632년부터 성당 현관, 지름 1.8m, 하수구 덮개설, 1485년 이름, 전설, 「로마의 휴일」 | 공식 관광 사이트 확인 (2026-12-21) | [Turismo Roma EN](https://turismoroma.it/en/places/mouth-truth), [Turismo Roma IT](https://www.turismoroma.it/it/luoghi/bocca-della-verit%C3%A0) |
 | 무게 1,300kg 이상, 운영 시간 9:30-17:50 | 이탈리아 관광청 확인 (2026-12-21) | [italia.it](https://www.italia.it/en/lazio/rome/bocca-della-verita) |
 | 1월 1일 휴관, 일요일 10:30 전례, 종탑 | 공식 관광 사이트 확인 (2026-12-21) | [Turismo Roma 성당 안내](https://turismoroma.it/en/places/basilica-santa-maria-cosmedin) |
 | 점심시간(13:00-14:00) 휴식 여부 | 언어판마다 다름 | **[확인 필요]** |
